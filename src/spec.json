@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo corsi di formazione interna",
+  "description": "Catalogo di corsi con docenti, date, disponibilità e iscrizioni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Esplora le sessioni formative e i posti ancora disponibili.",
+      "metrics": [
+        {
+          "label": "Corsi in catalogo",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        },
+        {
+          "label": "In partenza",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Varen",
+          "18/09/2026",
+          "6"
+        ],
+        [
+          "Dati per decisioni",
+          "Competenze digitali",
+          "Vela Neris",
+          "19/09/2026",
+          "4"
+        ],
+        [
+          "Accoglienza inclusiva",
+          "Servizi",
+          "Nubi Solen",
+          "22/09/2026",
+          "8"
+        ],
+        [
+          "Organizzare il lavoro",
+          "Organizzazione",
+          "Tera Volin",
+          "24/09/2026",
+          "5"
+        ],
+        [
+          "Sicurezza delle informazioni",
+          "Competenze digitali",
+          "Lumo Varen",
+          "26/09/2026",
+          "3"
+        ],
+        [
+          "Comunicazione tra uffici",
+          "Comunicazione",
+          "Vela Neris",
+          "29/09/2026",
+          "7"
+        ],
+        [
+          "Progettare servizi accessibili",
+          "Servizi",
+          "Nubi Solen",
+          "01/10/2026",
+          "4"
+        ],
+        [
+          "Pianificazione efficace",
+          "Organizzazione",
+          "Tera Volin",
+          "03/10/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Consulta le prossime sessioni per data e modalità di partecipazione.",
+      "metrics": [
+        {
+          "label": "Sessioni programmate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni online",
+          "value": "3"
+        },
+        {
+          "label": "Sessioni in presenza",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Data",
+        "Orario",
+        "Modalità",
+        "Luogo"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "18/09/2026",
+          "09:00",
+          "In presenza",
+          "Sala Lumo"
+        ],
+        [
+          "Dati per decisioni",
+          "19/09/2026",
+          "10:00",
+          "Online",
+          "Aula virtuale Neri"
+        ],
+        [
+          "Accoglienza inclusiva",
+          "22/09/2026",
+          "09:30",
+          "In presenza",
+          "Sala Vela"
+        ],
+        [
+          "Organizzare il lavoro",
+          "24/09/2026",
+          "14:00",
+          "In presenza",
+          "Sala Nubi"
+        ],
+        [
+          "Sicurezza delle informazioni",
+          "26/09/2026",
+          "09:00",
+          "Online",
+          "Aula virtuale Solen"
+        ],
+        [
+          "Comunicazione tra uffici",
+          "29/09/2026",
+          "11:00",
+          "In presenza",
+          "Sala Tera"
+        ],
+        [
+          "Progettare servizi accessibili",
+          "01/10/2026",
+          "09:30",
+          "Online",
+          "Aula virtuale Varen"
+        ],
+        [
+          "Pianificazione efficace",
+          "03/10/2026",
+          "14:00",
+          "In presenza",
+          "Sala Volin"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Data",
+        "Orario",
+        "Modalità",
+        "Luogo"
+      ]
+    },
+    {
+      "id": "iscrizioni-corsi",
+      "title": "Iscrizioni ai corsi",
+      "description": "Registra le iscrizioni e verifica lo stato dei posti assegnati.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Codice partecipante",
+        "Data iscrizione",
+        "Stato",
+        "Posti assegnati"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "PAR-204",
+          "10/09/2026",
+          "Confermata",
+          "1"
+        ],
+        [
+          "Dati per decisioni",
+          "PAR-205",
+          "10/09/2026",
+          "In attesa",
+          "0"
+        ],
+        [
+          "Accoglienza inclusiva",
+          "PAR-206",
+          "11/09/2026",
+          "Confermata",
+          "1"
+        ],
+        [
+          "Organizzare il lavoro",
+          "PAR-207",
+          "11/09/2026",
+          "Confermata",
+          "1"
+        ],
+        [
+          "Sicurezza delle informazioni",
+          "PAR-208",
+          "12/09/2026",
+          "In attesa",
+          "0"
+        ],
+        [
+          "Comunicazione tra uffici",
+          "PAR-209",
+          "12/09/2026",
+          "Confermata",
+          "1"
+        ],
+        [
+          "Progettare servizi accessibili",
+          "PAR-210",
+          "13/09/2026",
+          "In attesa",
+          "0"
+        ],
+        [
+          "Pianificazione efficace",
+          "PAR-211",
+          "13/09/2026",
+          "Confermata",
+          "1"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Codice partecipante",
+        "Data iscrizione",
+        "Stato",
+        "Posti assegnati"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
